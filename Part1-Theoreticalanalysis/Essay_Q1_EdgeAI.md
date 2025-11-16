@@ -1,0 +1,5 @@
+# Essay Q1: Edge AI vs Cloud AI
+
+Edge AI reduces latency by processing data locally on devices such as smartphones, Raspberry Pi, or embedded boards. This eliminates the need to transmit raw data to remote servers, avoiding round-trip delays caused by bandwidth constraints and server queueing. For real-time systems, these delays can be critical. Autonomous drones, for example, rely on millisecond-level responses for obstacle detection and collision avoidance. Edge inference enables immediate visual processing to adjust flight paths without waiting for cloud responses, ensuring safe operation even with weak connectivity.
+
+Edge AI also enhances privacy. Sensitive data—images, audio, health metrics—remains on-device, reducing risks of interception or misuse during transmission. Even when updates are sent, privacy-preserving strategies such as differential privacy or encrypted summaries can be applied. In practice, an autonomous drone inspecting farmland can classify objects locally and transmit only action summaries, protecting privacy while maintaining operational efficiency.
